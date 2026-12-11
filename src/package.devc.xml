@@ -3,9 +3,7 @@
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
    <DEVC>
-    <CTEXT>Deveploment Class For ABAP</CTEXT>
-    <COMP_POSID>BC</COMP_POSID>
-    <COMPONENT>HLB0009009</COMPONENT>
+    <CTEXT>Package for TEMPO SAP System</CTEXT>
    </DEVC>
   </asx:values>
  </asx:abap>
