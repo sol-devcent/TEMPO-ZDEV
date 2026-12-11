@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ADRC",
+      "MARA",
+      "MARC",
+      "T001W",
+      "ZDGPPEDT006"
+    ]
+  }
+}

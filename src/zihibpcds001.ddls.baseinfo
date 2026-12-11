@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "MAKT",
+      "MARA",
+      "MARC",
+      "MARM"
+    ]
+  }
+}

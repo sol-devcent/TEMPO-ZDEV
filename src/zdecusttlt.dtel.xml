@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZDECUSTTLT</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CACNS_PM_DAYS</DOMNAME>
+    <HEADLEN>33</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>33</SCRLEN3>
+    <DDTEXT>Data Element IBP Cust Transport Lead Time Customer Source</DDTEXT>
+    <REPTEXT>Customer Transportation Lead Time</REPTEXT>
+    <SCRTEXT_S>CuLeadTime</SCRTEXT_S>
+    <SCRTEXT_M>Cust Trans Lead Time</SCRTEXT_M>
+    <SCRTEXT_L>Customer Transportation Lead Time</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+  </asx:values>
+ </asx:abap>
+</abapGit>
