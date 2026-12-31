@@ -3208,7 +3208,7 @@
       <OBJ_CODE>000001</OBJ_CODE>
       <MODAL>D</MODAL>
       <NORM>X</NORM>
-      <INT_NOTE>Standard Maximum  Interaction</INT_NOTE>
+      <INT_NOTE>Standard Maximum Interaction</INT_NOTE>
      </RSMPE_ATRT>
      <RSMPE_ATRT>
       <OBJ_TYPE>B</OBJ_TYPE>
@@ -3237,7 +3237,7 @@
       <SUB_CODE>0001</SUB_CODE>
       <MODAL>D</MODAL>
       <NORM>X</NORM>
-      <INT_NOTE>Maintenance Plan  Upload</INT_NOTE>
+      <INT_NOTE>Maintenance Plan Upload</INT_NOTE>
      </RSMPE_ATRT>
     </DOC>
    </CUA>
@@ -3287,8 +3287,8 @@
     <item>
      <ID>I</ID>
      <KEY>008</KEY>
-     <ENTRY>Report Billing TNT</ENTRY>
-     <LENGTH>18</LENGTH>
+     <ENTRY>Report Billing  TNT</ENTRY>
+     <LENGTH>20</LENGTH>
     </item>
     <item>
      <ID>R</ID>

@@ -14,7 +14,7 @@
    <TSTCT>
     <SPRSL>E</SPRSL>
     <TCODE>ZGDFIR0001</TCODE>
-    <TTEXT>Reimbursement Amount   Report</TTEXT>
+    <TTEXT>Reimbursement Amount  Report</TTEXT>
    </TSTCT>
   </asx:values>
  </asx:abap>

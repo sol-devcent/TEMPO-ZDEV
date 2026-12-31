@@ -11,7 +11,7 @@
 *&                    xxxx xx xxxxxxx xxxx xx xx xx xxxxxxxxx          *
 *&---------------------------------------------------------------------*
 *&                                                                     *
-*& REVISION LOG                                                        *
+*& REVISION LOG                                                            *
 *&                                                                     *
 *& CRNO#    DATE         AUTHOR         DESCRIPTION                    *
 *& ----     ----         ------         -----------                    *
